@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The app lives in a subfolder. It is a static site with no build step, so there
+# is no build command. Paths below are relative to `base`.
+# Netlify also reads the netlify.toml inside `base`, so keep the two in sync.
+[build]
+  base = "CATGIRL-QUICK-HUB-CUTE/florr-cute"
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
