@@ -1,0 +1,9 @@
+CATGIRL QUICK HUB 可爱版
+此项目沿用现有 Supabase public.sites 表，不需要重建表。
+需要部署 Netlify Functions，不能只把 public 文件夹拖进 Netlify Drop。
+在 Netlify 的 Site configuration -> Environment variables 设置：
+SUPABASE_URL = Supabase 项目 URL
+SUPABASE_SERVICE_ROLE_KEY = Supabase service_role/secret key（只放 Netlify，勿公开）
+ADMIN_PASSWORD = 自己设置的管理员密码
+SESSION_SECRET = 自己生成的至少 32 位随机秘密字符串
+设置后重新部署。请勿把任何密钥发给别人。
